@@ -1,0 +1,3 @@
+We aim to build one software package that acts as a Rosetta Stone between different all church software. Our aim is simple, but the challenges are great. The more packages we are able to add, the more we can help push the Kingdom forward and help developers out there build amazing things to help churches.
+
+We are always open to suggestions, pull requests, and help from anyone wanting to contribute to the worldwide Church.
